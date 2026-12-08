@@ -16,13 +16,15 @@ body {
 /* Navigation Bar */
 header {
     width: 100%;
-    padding: 25px 8%;
+    padding: 25px 4%;
 }
 
 .navbar {
     display: flex;
-    justify-content: space-between;
+    justify-content: flex-start;
     align-items: center;
+    gap: 28px;
+    width: 100%;
 }
 
 .logo {
@@ -37,16 +39,18 @@ header {
 .nav-links {
     display: flex;
     list-style: none;
-    gap: 35px;
+    gap: 12px;
+    flex-wrap: nowrap;
+    align-items: center;
 }
 
 .nav-links a {
     text-decoration: none;
     color: #ffffff;
-    font-size: 15px;
+    font-size: 16px;
+    white-space: nowrap;
     transition: 0.3s;
 }
-
 .nav-links a:hover {
     color: #00e5c3;
 }
@@ -694,4 +698,10 @@ header {
     to {
         box-shadow: 0 0 35px rgba(0, 229, 195, 0.3);
     }
+}
+/* Prevent horizontal scrolling */
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
 }
